@@ -4,7 +4,9 @@ Pokemon Store
 
 2.Modelo Verbal.
 
-3.Diagrama de clases.
+3.Diagrama de clases.  
+
 ![](imagenes/DiagramaPokemonStore.png)
+
 4.Diagrama MVC.
 
