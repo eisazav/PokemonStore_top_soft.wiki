@@ -6,7 +6,7 @@ Pokemon Store
 
 3.Diagrama de clases.  
 
-![lab5](https://github.com/eisazav/top.Telematica-/blob/935dc46cc7b41a8534d5d50ad9eba562c8f3b9b8/Lab5/5.1/Captura2lab5.1.PNG)
+![imagenes](https://github.com/eisazav/PokemonStore_top_soft/blob/d708e96e29b67d5de7eedee76e656a4f63c66495/imagenes/DiagramaPokemonStore.png)
 
 4.Diagrama MVC.
 
