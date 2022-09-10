@@ -6,7 +6,7 @@ Pokemon Store
 
 # 2.Modelo Verbal.
 
-### El proyecto de Pokemon Store consiste en una plataforma web en la cual los usuarios podran obtener una representasion digital de los Pokemon, esto a través de la compra de un pokemon de manera individual, o con la compra de una caja, la cual puede contener un pokemon al azar, la cual puede tener uno o más pokemon.   
+El proyecto de Pokemon Store consiste en una plataforma web en la cual los usuarios podran obtener una representasion digital de los Pokemon, esto a través de la compra de un pokemon de manera individual, o con la compra de una caja, la cual puede contener un pokemon al azar, la cual puede tener uno o más pokemon.   
 
 # 3.Diagrama de clases.  
 
