@@ -25,3 +25,9 @@ Pint tambien puede buscar que archivos necesitan una corrección sin modificarlo
 ```bash
 ./vendor/bin/pint --test
 ```
+
+Pint tiene una configuración por defecto con las normas a seguir como se dijo al principio, pero tambien se pueden añadir o deshabilitar opciones de corrección según los requerimientos de cada usuario, estas configuraciones se encuentran en el archivo pint.json, el cual usted debera crear en la raiz de su proyecto:
+
+```bash
+pint.json
+```
