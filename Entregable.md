@@ -13,5 +13,5 @@ El proyecto de Pokemon Store consiste en una plataforma web en la cual los usuar
 ![imagenes](https://github.com/eisazav/PokemonStore_top_soft/blob/d708e96e29b67d5de7eedee76e656a4f63c66495/imagenes/DiagramaPokemonStore.png)
 
 # 4.Diagrama MVC.
-![imagenes](https://github.com/eisazav/PokemonStore_top_soft/blob/d708e96e29b67d5de7eedee76e656a4f63c66495/imagenes/DiagramaPokemonStore.png)
+![imagenes](https://github.com/eisazav/PokemonStore_top_soft/blob/4b6ca6a8ddc55adbac3072ac19e238e597ecdd74/imagenes/DiagramaArquitecturaMVC.drawio.png)
 
